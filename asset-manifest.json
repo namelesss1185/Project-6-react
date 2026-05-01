@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/Project-6-react/static/css/main.7b41023a.css",
+    "main.js": "/Project-6-react/static/js/main.9bbc7b8f.js",
+    "static/js/453.e9ba893b.chunk.js": "/Project-6-react/static/js/453.e9ba893b.chunk.js",
+    "static/media/project1.png": "/Project-6-react/static/media/project1.29b42ff89fc205bb6321.png",
+    "static/media/project2.png": "/Project-6-react/static/media/project2.d75d67d77b2a1391e475.png",
+    "static/media/project3.png": "/Project-6-react/static/media/project3.307cff3d757132ee6795.png",
+    "static/media/portofolio.png": "/Project-6-react/static/media/portofolio.1c19cc8f3412b188b1bf.png",
+    "static/media/illustration.png": "/Project-6-react/static/media/illustration.5e61d953ee9524a18ad2.png",
+    "static/media/background1.png": "/Project-6-react/static/media/background1.668669ac0283cbd74c5b.png",
+    "index.html": "/Project-6-react/index.html",
+    "main.7b41023a.css.map": "/Project-6-react/static/css/main.7b41023a.css.map",
+    "main.9bbc7b8f.js.map": "/Project-6-react/static/js/main.9bbc7b8f.js.map",
+    "453.e9ba893b.chunk.js.map": "/Project-6-react/static/js/453.e9ba893b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7b41023a.css",
+    "static/js/main.9bbc7b8f.js"
+  ]
+}
